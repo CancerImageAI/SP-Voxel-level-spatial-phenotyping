@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sp"
+version = "1.0.0"
+description = "SP: graph models of tumour voxel features from a CT foundation model"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "CC BY-NC 4.0" }
+# Dependencies are pinned in environment/sp.yml (main) and environment/radiomics.yml
+# (PyRadiomics); install those environments first, then `pip install -e .` if you want
+# to import sp from outside the repository.
+dependencies = []
+
+[tool.setuptools]
+packages = ["sp"]

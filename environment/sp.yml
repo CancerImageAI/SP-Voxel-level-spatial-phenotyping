@@ -1,0 +1,33 @@
+# Main environment: TAP-CT/UPA3D features, graphs, SP, Baseline, the
+# Radiomics models (not the feature extraction), evaluation and the demo.
+# Versions are those used for the paper (Ubuntu 24.04, CUDA 12.6).
+#   conda env create -f environment/sp.yml && conda activate sp
+# For a CPU-only install (enough for the demo), replace the cu126 index URL
+# with https://download.pytorch.org/whl/cpu
+name: sp
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu126
+      - torch==2.12.1
+      - torch-geometric==2.8.0
+      - torchsurv==0.2.0
+      - transformers==5.12.1
+      - huggingface_hub==1.20.1
+      - safetensors==0.8.0
+      - typing_extensions
+      - monai==1.6.0
+      - optuna==4.9.0
+      - scikit-learn==1.7.2
+      - scikit-survival==0.25.0
+      - xgboost==2.1.4
+      - numpy==2.2.6
+      - scipy==1.15.3
+      - pandas==2.3.3
+      - matplotlib==3.10.9
+      - SimpleITK==2.5.5
+      - joblib==1.5.3
+      - openpyxl==3.1.5

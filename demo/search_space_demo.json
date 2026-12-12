@@ -1,0 +1,6 @@
+{
+  "sp": {
+    "hidden_dim": [32, 64],
+    "num_layers": {"low": 2, "high": 3, "type": "int"}
+  }
+}

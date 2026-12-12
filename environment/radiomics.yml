@@ -1,0 +1,21 @@
+# PyRadiomics feature extraction (extract_radiomics_*.py, and the NGS / PD-L1
+# radiomics models). PyRadiomics 3.0.1 needs NumPy < 2 and is built against the
+# NumPy below, so NumPy and SimpleITK come from conda-forge first.
+#   conda env create -f environment/radiomics.yml && conda activate sp-radiomics
+# If the pip build of pyradiomics fails, run inside the activated environment:
+#   pip install --no-build-isolation pyradiomics==3.0.1
+name: sp-radiomics
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - numpy=1.22.4
+  - simpleitk=2.5.2
+  - pip
+  - pip:
+      - pyradiomics==3.0.1
+      - PyWavelets==1.6.0
+      - pandas==2.3.1
+      - scipy==1.13.1
+      - scikit-learn==1.6.1
+      - joblib==1.5.1
