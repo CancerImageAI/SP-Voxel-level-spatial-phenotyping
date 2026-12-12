@@ -189,7 +189,7 @@ Hamilton & Kim, arXiv:2511.16301). Please cite that work as well.
 
 ## Licence
 
-Copyright (c) 2026 [copyright holders].
+Copyright (c) 2026 Jing Gong, Lei Xing.
 
 The code is licensed under the Creative Commons Attribution-NonCommercial 4.0
 International licence (CC BY-NC 4.0); see `LICENSE`. The TAP-CT weights and the public
