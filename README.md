@@ -1,4 +1,4 @@
-# SP: graph models of tumour voxel features from a CT foundation model
+# SP: Voxel-level spatial phenotyping of the tumor microenvironment with vision foundation models
 
 Code for the model development in *Voxel-level spatial phenotyping of the tumor microenvironment with vision foundation models* ([submitted, 2026], [DOI]).
 
